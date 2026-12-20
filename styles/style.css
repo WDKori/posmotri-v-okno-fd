@@ -228,18 +228,10 @@ input[type="checkbox"]:checked + span {
   align-self: stretch;
 }
 
-.content:has(.error) .content__details {
-  justify-content: start;
-}
-
-.content:has(.error) .result {
-  padding-top: 75px;
-}
-
 .content__list-container {
   position: relative;
   overflow: auto;
-  max-height: 298px;
+  min-height: 298px;
 }
 
 .content__list {
@@ -247,7 +239,6 @@ input[type="checkbox"]:checked + span {
   display: flex;
   flex-direction: column;
   gap: 30px;
-  overflow-x: hidden;
   margin-bottom: 30px;
 }
 
@@ -295,7 +286,6 @@ input[type="checkbox"]:checked + span {
   display: grid;
   grid-template-columns: 196px 194px;
   align-items: start;
-  text-overflow: ellipsis;
 }
 
 .content__video-card-description-container {
