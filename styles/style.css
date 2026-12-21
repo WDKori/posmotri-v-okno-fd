@@ -231,7 +231,7 @@ input[type="checkbox"]:checked + span {
 .content__list-container {
   position: relative;
   overflow: auto;
-  min-height: 298px;
+  height: 298px;
 }
 
 .content__list {
